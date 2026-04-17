@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+chroma_db/
+documents/
+raw_data/
+raw_documents.db
+.venv/
+venv/
